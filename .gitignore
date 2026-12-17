@@ -1,0 +1,18 @@
+# data and model files stay local
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# archives
+*.zip
