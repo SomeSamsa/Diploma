@@ -1,6 +1,0 @@
-transformers>=4.48
-datasets>=2.20
-sentencepiece
-pandas
-matplotlib
-torch
