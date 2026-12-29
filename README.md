@@ -12,7 +12,7 @@ Paper draft (abstract, literature review, data, method, plan, risks):
 ## Structure
 
 ```
-Dimploma/
+Diploma/
 ├── README.md                  this file
 ├── requirements.txt
 ├── data/
